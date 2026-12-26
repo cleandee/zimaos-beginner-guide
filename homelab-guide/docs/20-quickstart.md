@@ -1,4 +1,4 @@
-# 21. The whole build as one story
+# 20. The whole build as one story
 
 This final chapter walks through the build from start to finish in plain language. Read it before you begin to see the shape of the job, or afterwards to check that nothing was missed. Each part points back to the chapter with the full steps.
 
