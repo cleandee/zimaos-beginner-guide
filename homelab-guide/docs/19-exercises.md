@@ -1,4 +1,4 @@
-# 20. Practice exercises
+# 19. Practice exercises
 
 These short exercises check that you can use the server, not just install it. Try each one before reading the hint. Do them at a quiet time and undo any temporary change when you finish.
 
