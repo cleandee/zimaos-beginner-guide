@@ -37,5 +37,5 @@ Software changes often. Menu names, port numbers and app versions may differ fro
 | 16. Questions and answers | docs/16-faq.md |
 | 17. Build workbook | docs/17-workbook.md |
 | 18. A closer look at your network | docs/18-networking.md |
-| 19. Practice exercises | docs/20-exercises.md |
-| 22. The whole build as one story | docs/21-quickstart.md |
+| 19. Practice exercises | docs/19-exercises.md |
+| 20. The whole build as one story | docs/20-quickstart.md |
